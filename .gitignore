@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments (pipenv with PIPENV_VENV_IN_PROJECT, venv, virtualenv)
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
